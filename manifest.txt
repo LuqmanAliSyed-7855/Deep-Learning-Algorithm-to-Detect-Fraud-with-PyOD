@@ -1,0 +1,36 @@
+
+### Project Overview
+The project is focused on fraud detection using deep learning, specifically leveraging the AutoEncoder model from the PyOD library. The goal is to detect fraudulent transactions in a credit card dataset available on Kaggle. The model uses anomaly detection by calculating reconstruction errors to identify outliers.
+
+### Dataset Information
+- Name: Credit Card Transactions
+- Source: Kaggle
+- File Format: CSV
+- Columns: Includes features such as time, various principal components (V1 to V28), transaction amount, and the target class column indicating whether the transaction is fraudulent (Class).
+
+### Model Configuration
+- Algorithm: AutoEncoder
+- Library: PyOD
+#### Hyperparameters:
+  - Contamination: 0.01 (indicating expected outlier fraction)
+  - Hidden Neuron List: [64, 32, 32, 64] (layers configuration)
+  - Epochs: 100
+  - Batch Size: 32
+
+### Evaluation Metrics
+- Confusion Matrix
+- Precision
+- Recall
+- F1-Score
+
+### Visualizations Included
+- Confusion Matrix for model performance evaluation
+- Distribution of anomaly scores to understand the score spread
+- Anomaly scores with a threshold to visualize how anomalies are identified
+
+### Tools Used
+- Python for coding
+- PyOD for anomaly detection
+- scikit-learn for data preprocessing and model evaluation
+- matplotlib and seaborn for visualizations
+
